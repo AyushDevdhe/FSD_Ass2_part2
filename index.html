@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Demo</title>
+    <link rel="stylesheet" href="dom-styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 id="mainHeading">Interactive DOM Manipulation Demo</h1>
+            <p class="subtitle">Explore JavaScript and jQuery DOM Operations</p>
+        </header>
+
+        <!-- Section 1: getElementById -->
+        <section class="demo-section">
+            <h2 class="section-title">1. getElementById - Change Text & Color</h2>
+            <div class="demo-box">
+                <p id="demoText">This text will be modified using getElementById</p>
+                <button onclick="changeTextById()">Change Text</button>
+                <button onclick="changeColorById()">Change Color</button>
+            </div>
+        </section>
+
+        <!-- Section 2: getElementsByTagName -->
+        <section class="demo-section">
+            <h2 class="section-title">2. getElementsByTagName - Style All Paragraphs</h2>
+            <div class="demo-box">
+                <p class="sample-para">First paragraph to style</p>
+                <p class="sample-para">Second paragraph to style</p>
+                <p class="sample-para">Third paragraph to style</p>
+                <button onclick="styleByTagName()">Style All Paragraphs</button>
+            </div>
+        </section>
+
+        <!-- Section 3: getElementsByClassName -->
+        <section class="demo-section">
+            <h2 class="section-title">3. getElementsByClassName - Change Position</h2>
+            <div class="demo-box">
+                <div class="movable-box">Box 1</div>
+                <div class="movable-box">Box 2</div>
+                <div class="movable-box">Box 3</div>
+                <button onclick="changePosition()">Move Boxes</button>
+                <button onclick="resetPosition()">Reset Position</button>
+            </div>
+        </section>
+
+        <!-- Section 4: innerHTML Property -->
+        <section class="demo-section">
+            <h2 class="section-title">4. innerHTML - Dynamic Content Update</h2>
+            <div class="demo-box">
+                <div id="contentBox">
+                    <p>Original content here</p>
+                </div>
+                <button onclick="updateInnerHTML()">Update Content</button>
+                <button onclick="addHTMLList()">Add List</button>
+            </div>
+        </section>
+
+        <!-- Section 5: Change Image Source -->
+        <section class="demo-section">
+            <h2 class="section-title">5. Change Image Source</h2>
+            <div class="demo-box">
+                <img id="dynamicImage" src="https://via.placeholder.com/300x200/3498db/ffffff?text=Image+1" alt="Dynamic Image">
+                <div class="button-group">
+                    <button onclick="changeImage(1)">Image 1</button>
+                    <button onclick="changeImage(2)">Image 2</button>
+                    <button onclick="changeImage(3)">Image 3</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: Add and Delete Nodes -->
+        <section class="demo-section">
+            <h2 class="section-title">6. Add & Delete Text Nodes</h2>
+            <div class="demo-box">
+                <ul id="itemList">
+                    <li>Existing Item 1</li>
+                    <li>Existing Item 2</li>
+                </ul>
+                <input type="text" id="newItemText" placeholder="Enter new item">
+                <button onclick="addTextNode()">Add Item</button>
+                <button onclick="deleteLastNode()">Delete Last Item</button>
+            </div>
+        </section>
+
+        <!-- Section 7: jQuery Operations -->
+        <section class="demo-section jquery-section">
+            <h2 class="section-title">7. jQuery Operations</h2>
+            
+            <!-- Change Button Text -->
+            <div class="demo-box">
+                <h3>Change Button Text</h3>
+                <button id="jqueryBtn">Original Button Text</button>
+                <button onclick="changeButtonText()">Change Text with jQuery</button>
+            </div>
+
+            <!-- Set Background Image -->
+            <div class="demo-box">
+                <h3>Set Background Image</h3>
+                <div id="bgBox" class="background-box">
+                    Background will change here
+                </div>
+                <button onclick="setBackgroundImage()">Apply Background</button>
+                <button onclick="removeBackground()">Remove Background</button>
+            </div>
+
+            <!-- Access Form Data -->
+            <div class="demo-box">
+                <h3>Access Form Data</h3>
+                <form id="demoForm">
+                    <input type="text" id="userName" placeholder="Enter name" class="form-input">
+                    <input type="email" id="userEmail" placeholder="Enter email" class="form-input">
+                    <select id="userCountry" class="form-input">
+                        <option value="">Select Country</option>
+                        <option value="India">India</option>
+                        <option value="USA">USA</option>
+                        <option value="UK">UK</option>
+                    </select>
+                    <button type="button" onclick="getFormData()">Get Form Data</button>
+                </form>
+                <div id="formOutput"></div>
+            </div>
+
+            <!-- Add Attribute -->
+            <div class="demo-box">
+                <h3>Add Attributes with jQuery</h3>
+                <img id="attributeImage" src="https://via.placeholder.com/200x150/e74c3c/ffffff?text=No+Title" alt="Sample">
+                <p id="attributeText">This text has no special attributes</p>
+                <button onclick="addAttributes()">Add Attributes</button>
+                <button onclick="showAttributes()">Show Attributes</button>
+            </div>
+        </section>
+
+        <!-- Display Area -->
+        <section class="demo-section">
+            <h2 class="section-title">Output Console</h2>
+            <div id="outputConsole" class="output-console">
+                <p>Actions will be logged here...</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="dom-script.js"></script>
+</body>
+</html>
